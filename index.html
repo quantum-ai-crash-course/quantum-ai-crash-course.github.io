@@ -13,9 +13,17 @@ hr { border: none; border-top: 1px solid #999; margin: 20px 0; }
 .clase .titulo { font-weight: bold; }
 .clase .links { color: #333; }
 #clases > summary { font-size: 15px; font-weight: bold; cursor: pointer; margin-top: 28px; }
+.pagina { display: flex; gap: 40px; align-items: flex-start; }
+.contenido { flex: 1; min-width: 0; }
+.flyer { width: 260px; flex-shrink: 0; text-align: center; }
+.flyer img { width: 100%; height: auto; border: 1px solid #999; display: block; margin-bottom: 6px; }
+@media (max-width: 720px) { .pagina { flex-direction: column; } .flyer { width: 100%; max-width: 260px; } }
 </style>
 </head>
 <body>
+
+<div class="pagina">
+<div class="contenido">
 
 <h1>Quantum+AI Crash Course</h1>
 Diplomatura en IA + Computación Cuántica con enfoque en Aplicaciones, Universidad Abierta Interamericana, 2026.<br>
@@ -145,6 +153,13 @@ Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de conce
 <hr>
 
 Quantum+AI Crash Course · <a href="https://github.com/quantum-ai-crash-course">github.com/quantum-ai-crash-course</a>
+
+</div>
+
+<aside class="flyer">
+<a href="flyer.pdf" target="_blank" rel="noopener"><img src="flyer.png" alt="Flyer de la diplomatura en IA + Computación Cuántica, UAI 2026">Flyer UAI (PDF)</a>
+</aside>
+</div>
 
 </body>
 </html>
