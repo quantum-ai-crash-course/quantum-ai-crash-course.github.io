@@ -18,6 +18,12 @@ hr { border: none; border-top: 1px solid #999; margin: 20px 0; }
 .flyer { width: 260px; flex-shrink: 0; text-align: center; }
 .flyer img { width: 100%; height: auto; border: 1px solid #999; display: block; margin-bottom: 6px; }
 @media (max-width: 720px) { .pagina { flex-direction: column; } .flyer { width: 100%; max-width: 260px; } }
+.proyectos { display: flex; gap: 32px; align-items: flex-start; }
+.proyectos .lista { flex: 1; min-width: 0; }
+.book { width: 45%; flex-shrink: 0; position: sticky; top: 12px; text-align: center; }
+.book iframe { width: 100%; height: 80vh; min-height: 420px; border: 1px solid #999; display: block; margin-bottom: 6px; }
+.book img { display: none; }
+@media (max-width: 900px) { .proyectos { flex-direction: column; } .book { width: 100%; position: static; } .book iframe { display: none; } .book img { display: block; width: 100%; max-width: 260px; height: auto; border: 1px solid #999; margin: 0 auto 6px; } }
 </style>
 </head>
 <body>
@@ -150,10 +156,21 @@ Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de conce
 
 </details>
 
+
+
+</div>
+
+<aside class="flyer">
+<a href="flyer.pdf" target="_blank" rel="noopener"><img src="flyer.png" alt="Flyer de la diplomatura en IA + Computación Cuántica, UAI 2026">Flyer UAI (PDF)</a>
+</aside>
+</div>
+
 <details id="proyectos-finales">
 <summary>Proyectos finales 2026</summary>
 
 <br>
+<div class="proyectos">
+<div class="lista">
 <p class="clase">
 <span class="titulo">Kernels cuánticos: ¿la partícula es browniana o anómala?</span><br>
 Julián Lastra, Karen Consoli, Nicolás Contardi<br>
@@ -196,14 +213,14 @@ Leonardo Devia, Mariano Devia<br>
 <span class="links">Prototipo de firmas digitales poscuánticas, estandarizadas por el NIST, para transacciones tipo blockchain, con una hoja de ruta de migración a 36 meses.</span>
 </p>
 
-</details>
-
 </div>
-
-<aside class="flyer">
-<a href="flyer.pdf" target="_blank" rel="noopener"><img src="flyer.png" alt="Flyer de la diplomatura en IA + Computación Cuántica, UAI 2026">Flyer UAI (PDF)</a>
+<aside class="book">
+<iframe src="proyectos-finales-2026.pdf" title="Book de proyectos finales 2026" loading="lazy"></iframe>
+<a href="proyectos-finales-2026.pdf" target="_blank" rel="noopener"><img src="book.png" alt="Portada del book de proyectos finales 2026" loading="lazy">Ver el book</a> ·
+<a href="proyectos-finales-2026.pdf" download>Descargar (PDF)</a>
 </aside>
 </div>
+</details>
 
 </body>
 </html>
