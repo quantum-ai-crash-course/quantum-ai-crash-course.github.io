@@ -35,10 +35,7 @@ h3 { font-size: 20px; line-height: 1.4; margin: 40px 0 12px; }
 .flyer { width: 300px; flex-shrink: 0; text-align: center; margin: 16px 0 0 auto; }
 .flyer img { width: 100%; height: auto; border: 1px solid var(--linea); display: block; margin-bottom: 6px; }
 section { border-top: 1px solid var(--linea); margin-top: 48px; padding-top: 32px; }
-.temario { display: grid; grid-template-columns: 250px minmax(0, 78ch); gap: 48px; }
-.indice { position: sticky; top: 72px; align-self: start; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.4; }
-.indice a { text-decoration: none; }
-.indice a:hover { text-decoration: underline; }
+.temario { max-width: 78ch; }
 .modulo { border-bottom: 1px solid var(--linea); padding: 12px 0; }
 .modulo:first-child { padding-top: 0; }
 .modulo summary { cursor: pointer; }
@@ -57,9 +54,7 @@ section { border-top: 1px solid var(--linea); margin-top: 48px; padding-top: 32p
   body { font-size: 17px; }
   .pagina, .proyectos { flex-direction: column; }
   .flyer { width: 100%; max-width: 260px; margin: 0 auto; }
-  .temario { grid-template-columns: 1fr; gap: 28px; }
-  .indice { position: static; }
-  .book { width: 100%; position: static; } .book iframe { display: none; }
+    .book { width: 100%; position: static; } .book iframe { display: none; }
   .book img { display: block; width: 100%; max-width: 260px; height: auto; border: 1px solid var(--linea); margin: 0 auto 6px; }
 }
 </style>
@@ -108,13 +103,6 @@ Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de conce
 <section id="clases">
 <h2>Clases</h2>
 <div class="temario">
-<nav class="indice" aria-label="Módulos">
-<a href="#modulo-1">Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</a>
-<a href="#modulo-2">Módulo 2 · Fundamentos de física y computación cuántica</a>
-<a href="#modulo-3">Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</a>
-<a href="#modulo-4">Módulo 4 · Vigilancia tecnológica e IA agéntica</a>
-<a href="#modulo-5">Módulo 5 · Proyectos finales</a>
-</nav>
 <div>
 
     <details class="modulo" id="modulo-1"><summary><h3>Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</h3></summary>
@@ -211,11 +199,6 @@ L. D., M. D.<br>
 </section>
 
 </main>
-<script>
-function abrir(h) { var d = h && document.getElementById(h.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; }
-document.addEventListener('click', function (e) { var a = e.target.closest('.indice a'); if (a) abrir(a.hash); });
-abrir(location.hash);
-</script>
 
 </body>
 </html>
