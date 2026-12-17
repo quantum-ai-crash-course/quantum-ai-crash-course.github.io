@@ -39,7 +39,11 @@ section { border-top: 1px solid var(--linea); margin-top: 48px; padding-top: 32p
 .indice { position: sticky; top: 72px; align-self: start; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.4; }
 .indice a { text-decoration: none; }
 .indice a:hover { text-decoration: underline; }
-.temario h3:first-child { margin-top: 0; }
+.modulo { border-bottom: 1px solid var(--linea); padding: 12px 0; }
+.modulo:first-child { padding-top: 0; }
+.modulo summary { cursor: pointer; }
+.modulo summary h3 { display: inline; margin: 0; }
+.modulo[open] summary { margin-bottom: 16px; }
 .clase { margin: 0 0 18px; }
 .clase .titulo { font-weight: bold; }
 .clase .links { color: var(--suave); }
@@ -113,31 +117,41 @@ Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de conce
 </nav>
 <div>
 
-    <h3 id="modulo-1">Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</h3>
+    <details class="modulo" id="modulo-1"><summary><h3>Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</h3></summary>
+
     <p class="clase"><span class="titulo">Clase 1 || Un tour por las tecnologías cuánticas</span><br><span class="links">Qué son y para qué sirven. Computación, simulación, comunicaciones y sensado.</span></p>
     <p class="clase"><span class="titulo">Clase 2 || Principales casos de uso</span><br><span class="links">Era NISQ, Shor y Grover a vuelo de pájaro, simulación de sistemas cuánticos y optimización.</span></p>
     <p class="clase"><span class="titulo">Clase 3 || Principales casos de uso (II)</span></p>
     <p class="clase"><span class="titulo">Clase 4 || Clase práctica y presentación de trabajos del Módulo 1</span><br><span class="links">Lectura y presentación de papers en grupo.</span></p>
-    <h3 id="modulo-2">Módulo 2 · Fundamentos de física y computación cuántica</h3>
+    </details>
+<details class="modulo" id="modulo-2"><summary><h3>Módulo 2 · Fundamentos de física y computación cuántica</h3></summary>
+
     <p class="clase"><span class="titulo">Clase 5 || Estados y medidas cuánticas</span><br><span class="links">Información cuántica, esfera de Bloch y medidas, con las redes neuronales cuánticas como hilo conductor.</span></p>
     <p class="clase"><span class="titulo">Clase 6 || Observables y valor medio</span><br><span class="links">Matrices hermíticas, teorema espectral, valor medio, el hamiltoniano como función de costo.</span></p>
     <p class="clase"><span class="titulo">Clases 7, 8 y 9 || Entrelazamiento, circuitos y algoritmos cuánticos</span><br><span class="links">Producto tensorial, evolución temporal, compuertas, estados de Bell, circuitos parametrizables e introducción a los algoritmos cuánticos.</span></p>
     <p class="clase"><span class="titulo">Clase 10 || El algoritmo de Shor</span><br><span class="links">Factorización y RSA, búsqueda del orden, factorización de 15. Incluye ejecución de código cuántico en la nube.</span></p>
     <p class="clase"><span class="titulo">Clase 11 || Presentación de trabajos del Módulo 2</span></p>
-    <h3 id="modulo-3">Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</h3>
+    </details>
+<details class="modulo" id="modulo-3"><summary><h3>Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</h3></summary>
+
     <p class="clase"><span class="titulo">Clase 12 || Introducción a las redes neuronales</span><br><span class="links">Diferenciación automática usando JAX.</span></p>
     <p class="clase"><span class="titulo">Clase 13 || Una red neuronal cuántica desde cero</span><br><span class="links">QNN programada a mano y loop de entrenamiento.</span></p>
     <p class="clase"><span class="titulo">Clase 14 || PennyLane</span><br><span class="links">Programación cuántica con librerías: templates, optimizadores y hardware real.</span></p>
     <p class="clase"><span class="titulo">Clase 15 || Optimización con circuitos cuánticos variacionales</span><br><span class="links">Una introducción a algunas aplicaciones en finanzas y procesado de grafos.</span></p>
     <p class="clase"><span class="titulo">Clase 16 || Modelos generativos cuánticos</span><br><span class="links">La computadora cuántica como sampler. De las GANs clásicas a las qGANs.</span></p>
     <p class="clase"><span class="titulo">Clase 17 || Tópicos avanzados de Quantum Machine Learning</span><br><span class="links">The hype detector, y por qué los VQAs son un punto de partida y no de llegada.</span></p>
-    <h3 id="modulo-4">Módulo 4 · Vigilancia tecnológica e IA agéntica</h3>
+    </details>
+<details class="modulo" id="modulo-4"><summary><h3>Módulo 4 · Vigilancia tecnológica e IA agéntica</h3></summary>
+
     <p class="clase"><span class="titulo">Clase 18 || Vigilancia tecnológica</span><br><span class="links">Ecosistemas e iniciativas cuánticas, la región y Argentina, hoja de ruta.</span></p>
     <p class="clase"><span class="titulo">Clase 19 || IA agéntica para Quantum</span><br><span class="links">MCPs y skills.</span></p>
-    <h3 id="modulo-5">Módulo 5 · Proyectos finales</h3>
+    </details>
+<details class="modulo" id="modulo-5"><summary><h3>Módulo 5 · Proyectos finales</h3></summary>
+
     <p class="clase"><span class="titulo">Clases 20 a 23 || Trabajo personalizado y desarrollo de proyectos finales</span></p>
     <p class="clase"><span class="titulo">Clase 24 || Presentación de proyectos finales</span></p>
-  </div>
+  </details>
+</div>
 </div>
 </section>
 
@@ -147,43 +161,43 @@ Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de conce
 <div class="lista">
 <p class="clase">
 <span class="titulo">Kernels cuánticos: ¿la partícula es browniana o anómala?</span><br>
-Julián Lastra, Karen Consoli, Nicolás Contardi<br>
+J. L., K. C., N. C.<br>
 <span class="links">Un kernel cuántico y uno clásico clasifican trayectorias de partículas como brownianas o anómalas. Ambos aciertan el 68%; el cuántico requeriría millones de ejecuciones de circuito en un equipo real.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">Detección de anomalías en centrales nucleares</span><br>
-Carlos Arroyo, Alejandro Sagula, César Armesto<br>
+C. A., A. S., C. A.<br>
 <span class="links">Autoencoders clásico y cuántico ante un accidente simulado de pérdida de refrigerante. Ambos alertan unos 16 minutos antes que las protecciones automáticas, aunque también dan falsas alarmas en operación normal.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">Optimización de una cartera de YPF y Petrobras</span><br>
-Natalia Cuellas, Mariano Mileti, Rodrigo Uranga<br>
+N. C., M. M., R. U.<br>
 <span class="links">Cuatro optimizadores, entre ellos el algoritmo cuántico QAOA, deciden cada día una cartera con datos reales de 2025. El QAOA simulado perdió menos, aun resolviendo peor el problema planteado.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">¿Mejor que lo clásico?</span><br>
-Vicente Monteverde, Alejandro Miguez, Enrique Vazquez<br>
+V. M., A. M., E. V.<br>
 <span class="links">Revisión de cómo se compara el aprendizaje cuántico con el clásico y experimento de discriminación de estados en el procesador superconductor IQM Garnet, el único del curso en hardware real.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">El puente espectral</span><br>
-Erica Destefano, Germán Leventan Sago, Martín Pratto Chiarella<br>
+E. D., G. L., M. P.<br>
 <span class="links">Revisión del enfoque espectral del aprendizaje automático cuántico a partir de un artículo de 2026 del grupo de investigación de Xanadu.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">Adaptadores unitarios de Cayley en modelos de lenguaje</span><br>
-Ignacio Schulz, Karen Robledo, Santiago Zin<br>
+I. S., K. R., S. Z.<br>
 <span class="links">Análisis de una propuesta de 2026 que inserta operaciones ejecutables en hardware cuántico de IBM dentro del modelo de lenguaje Llama 3.1, con una réplica propia en miniatura.</span>
 </p>
 
 <p class="clase">
 <span class="titulo">Q-MIGRATE: migración poscuántica en infraestructuras blockchain</span><br>
-Leonardo Devia, Mariano Devia<br>
+L. D., M. D.<br>
 <span class="links">Prototipo de firmas digitales poscuánticas, estandarizadas por el NIST, para transacciones tipo blockchain, con una hoja de ruta de migración a 36 meses.</span>
 </p>
 
@@ -197,6 +211,11 @@ Leonardo Devia, Mariano Devia<br>
 </section>
 
 </main>
+<script>
+function abrir(h) { var d = h && document.getElementById(h.slice(1)); if (d && d.tagName === 'DETAILS') d.open = true; }
+document.addEventListener('click', function (e) { var a = e.target.closest('.indice a'); if (a) abrir(a.hash); });
+abrir(location.hash);
+</script>
 
 </body>
 </html>
