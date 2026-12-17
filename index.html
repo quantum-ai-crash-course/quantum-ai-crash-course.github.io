@@ -3,32 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quantum+AI Crash Course</title>
-<style type="text/css">
-body { font-family: Verdana, Helvetica, Arial, sans-serif; font-size: 19px; color: #000; background: #fff; margin: 20px 24px; }
-h1 { font-size: 28px; margin-bottom: 4px; }
-h2 { font-size: 21px; margin-top: 28px; margin-bottom: 6px; }
-hr { border: none; border-top: 1px solid #999; margin: 20px 0; }
-.clase { margin-bottom: 14px; }
+<title>Quantum+AI Crash Course | Computación cuántica y QML, UAI 2026</title>
+<meta name="description" content="Curso de computación cuántica y quantum machine learning con enfoque aplicado, en la Universidad Abierta Interamericana (2026): temario clase por clase y proyectos finales.">
+<meta name="author" content="Matías Bilkis">
+<link rel="canonical" href="https://quantum-ai-crash-course.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext x='16' y='24' font-size='22' font-family='serif' text-anchor='middle'%3E%CF%88%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:url" content="https://quantum-ai-crash-course.github.io/">
+<meta property="og:title" content="Quantum+AI Crash Course">
+<meta property="og:description" content="Curso de computación cuántica y quantum machine learning con enfoque aplicado, en la Universidad Abierta Interamericana (2026): temario clase por clase y proyectos finales.">
+<meta property="og:image" content="https://quantum-ai-crash-course.github.io/flyer.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Quantum+AI Crash Course", "alternateName": "Diplomatura en IA + Computación Cuántica con enfoque en Aplicaciones", "description": "Curso de computación cuántica y quantum machine learning con enfoque aplicado, en la Universidad Abierta Interamericana (2026): temario clase por clase y proyectos finales.", "url": "https://quantum-ai-crash-course.github.io/", "inLanguage": "es", "provider": {"@type": "CollegeOrUniversity", "name": "Universidad Abierta Interamericana"}, "author": {"@type": "Person", "name": "Matías Bilkis"}, "teaches": ["Computación cuántica", "Quantum machine learning", "Redes neuronales cuánticas", "PennyLane", "Qiskit"]}</script>
+<style>
+:root { --texto: #111; --suave: #444; --linea: #ddd; --link: #1a3f8b; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { font-family: Verdana, Helvetica, Arial, sans-serif; font-size: 19px; line-height: 1.6; color: var(--texto); background: #fff; margin: 0; }
+a { color: var(--link); text-underline-offset: 3px; }
+.barra { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--linea); }
+.barra div { max-width: 1280px; margin: 0 auto; padding: 10px 28px; display: flex; gap: 6px 28px; flex-wrap: wrap; font-size: 17px; }
+.barra a { color: var(--texto); text-decoration: none; padding: 4px 0; }
+.barra a:hover { text-decoration: underline; }
+main { max-width: 1280px; margin: 0 auto; padding: 24px 28px 80px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 12px 0 8px; }
+h2 { font-size: 24px; margin: 0 0 20px; }
+h3 { font-size: 20px; line-height: 1.4; margin: 40px 0 12px; }
+.pagina { display: flex; gap: 56px; align-items: flex-start; }
+.contenido { flex: 1; min-width: 0; max-width: 78ch; }
+.flyer { width: 300px; flex-shrink: 0; text-align: center; margin: 16px 0 0 auto; }
+.flyer img { width: 100%; height: auto; border: 1px solid var(--linea); display: block; margin-bottom: 6px; }
+section { border-top: 1px solid var(--linea); margin-top: 48px; padding-top: 32px; }
+.temario { display: grid; grid-template-columns: 250px minmax(0, 78ch); gap: 48px; }
+.indice { position: sticky; top: 72px; align-self: start; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.4; }
+.indice a { text-decoration: none; }
+.indice a:hover { text-decoration: underline; }
+.temario h3:first-child { margin-top: 0; }
+.clase { margin: 0 0 18px; }
 .clase .titulo { font-weight: bold; }
-.clase .links { color: #333; }
-#clases > summary, #proyectos-finales > summary { font-size: 21px; font-weight: bold; cursor: pointer; margin-top: 28px; }
-.pagina { display: flex; gap: 40px; align-items: flex-start; }
-.contenido { flex: 1; min-width: 0; }
-.flyer { width: 300px; flex-shrink: 0; text-align: center; }
-.flyer img { width: 100%; height: auto; border: 1px solid #999; display: block; margin-bottom: 6px; }
-@media (max-width: 720px) { .pagina { flex-direction: column; } .flyer { width: 100%; max-width: 260px; } }
-.proyectos { display: flex; gap: 32px; align-items: flex-start; }
+.clase .links { color: var(--suave); }
+.proyectos { display: flex; gap: 40px; align-items: flex-start; }
 .proyectos .lista { flex: 1; min-width: 0; }
-.book { width: 45%; flex-shrink: 0; position: sticky; top: 12px; text-align: center; }
-.book iframe { width: 100%; height: 80vh; min-height: 420px; border: 1px solid #999; display: block; margin-bottom: 6px; }
+.proyectos .clase { margin-bottom: 28px; }
+.book { width: 45%; flex-shrink: 0; position: sticky; top: 72px; text-align: center; }
+.book iframe { width: 100%; height: 76vh; min-height: 420px; border: 1px solid var(--linea); display: block; margin-bottom: 6px; }
 .book img { display: none; }
-@media (max-width: 900px) { .proyectos { flex-direction: column; } .book { width: 100%; position: static; } .book iframe { display: none; } .book img { display: block; width: 100%; max-width: 260px; height: auto; border: 1px solid #999; margin: 0 auto 6px; } }
+@media (max-width: 900px) {
+  body { font-size: 17px; }
+  .pagina, .proyectos { flex-direction: column; }
+  .flyer { width: 100%; max-width: 260px; margin: 0 auto; }
+  .temario { grid-template-columns: 1fr; gap: 28px; }
+  .indice { position: static; }
+  .book { width: 100%; position: static; } .book iframe { display: none; }
+  .book img { display: block; width: 100%; max-width: 260px; height: auto; border: 1px solid var(--linea); margin: 0 auto 6px; }
+}
 </style>
 </head>
 <body>
 
-<div class="pagina">
+<nav class="barra" aria-label="Secciones"><div>
+<a href="#curso">El curso</a>
+<a href="#clases">Clases</a>
+<a href="#proyectos-finales">Proyectos finales</a>
+</div></nav>
+
+<main>
+<div class="pagina" id="curso">
 <div class="contenido">
 
 <h1>Quantum+AI Crash Course</h1>
@@ -47,49 +88,61 @@ Recorremos el contexto industrial, los fundamentos (qubits, medidas, observables
 Como cierre, los estudiantes desarrollan en grupo un proyecto de prueba de concepto aplicado a un problema real.
 </p>
 
-<hr>
 
-<details id="clases">
-<summary>Clases</summary>
-    <h2>Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</h2>
-    <p class="clase"><span class="titulo">Clase 1 || Un tour por las tecnologías cuánticas</span><br><span class="links">Qué son y para qué sirven. Computación, simulación, comunicaciones y sensado.</span></p>
-    <p class="clase"><span class="titulo">Clase 2 || Principales casos de uso</span><br><span class="links">Era NISQ, Shor y Grover a vuelo de pájaro, simulación de sistemas cuánticos y optimización.</span></p>
-    <p class="clase"><span class="titulo">Clase 3 || Principales casos de uso (II)</span></p>
-    <p class="clase"><span class="titulo">Clase 4 || Clase práctica y presentación de trabajos del Módulo 1</span><br><span class="links">Lectura y presentación de papers en grupo.</span></p>
-    <h2>Módulo 2 · Fundamentos de física y computación cuántica</h2>
-    <p class="clase"><span class="titulo">Clase 5 || Estados y medidas cuánticas</span><br><span class="links">Información cuántica, esfera de Bloch y medidas, con las redes neuronales cuánticas como hilo conductor.</span></p>
-    <p class="clase"><span class="titulo">Clase 6 || Observables y valor medio</span><br><span class="links">Matrices hermíticas, teorema espectral, valor medio, el hamiltoniano como función de costo.</span></p>
-    <p class="clase"><span class="titulo">Clases 7, 8 y 9 || Entrelazamiento, circuitos y algoritmos cuánticos</span><br><span class="links">Producto tensorial, evolución temporal, compuertas, estados de Bell, circuitos parametrizables e introducción a los algoritmos cuánticos.</span></p>
-    <p class="clase"><span class="titulo">Clase 10 || El algoritmo de Shor</span><br><span class="links">Factorización y RSA, búsqueda del orden, factorización de 15. Incluye ejecución de código cuántico en la nube.</span></p>
-    <p class="clase"><span class="titulo">Clase 11 || Presentación de trabajos del Módulo 2</span></p>
-    <h2>Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</h2>
-    <p class="clase"><span class="titulo">Clase 12 || Introducción a las redes neuronales</span><br><span class="links">Diferenciación automática usando JAX.</span></p>
-    <p class="clase"><span class="titulo">Clase 13 || Una red neuronal cuántica desde cero</span><br><span class="links">QNN programada a mano y loop de entrenamiento.</span></p>
-    <p class="clase"><span class="titulo">Clase 14 || PennyLane</span><br><span class="links">Programación cuántica con librerías: templates, optimizadores y hardware real.</span></p>
-    <p class="clase"><span class="titulo">Clase 15 || Optimización con circuitos cuánticos variacionales</span><br><span class="links">Una introducción a algunas aplicaciones en finanzas y procesado de grafos.</span></p>
-    <p class="clase"><span class="titulo">Clase 16 || Modelos generativos cuánticos</span><br><span class="links">La computadora cuántica como sampler. De las GANs clásicas a las qGANs.</span></p>
-    <p class="clase"><span class="titulo">Clase 17 || Tópicos avanzados de Quantum Machine Learning</span><br><span class="links">The hype detector, y por qué los VQAs son un punto de partida y no de llegada.</span></p>
-    <h2>Módulo 4 · Vigilancia tecnológica e IA agéntica</h2>
-    <p class="clase"><span class="titulo">Clase 18 || Vigilancia tecnológica</span><br><span class="links">Ecosistemas e iniciativas cuánticas, la región y Argentina, hoja de ruta.</span></p>
-    <p class="clase"><span class="titulo">Clase 19 || IA agéntica para Quantum</span><br><span class="links">MCPs y skills.</span></p>
-    <h2>Módulo 5 · Proyectos finales</h2>
-    <p class="clase"><span class="titulo">Clases 20 a 23 || Trabajo personalizado y desarrollo de proyectos finales</span></p>
-    <p class="clase"><span class="titulo">Clase 24 || Presentación de proyectos finales</span></p>
-  </details>
+
+
 
 
 
 </div>
 
 <aside class="flyer">
-<a href="flyer.pdf" target="_blank" rel="noopener"><img src="flyer.png" alt="Flyer de la diplomatura en IA + Computación Cuántica, UAI 2026">Flyer UAI (PDF)</a>
+<a href="flyer.pdf" target="_blank" rel="noopener"><img src="flyer.png" width="520" height="736" alt="Flyer de la diplomatura en IA + Computación Cuántica, UAI 2026">Flyer UAI (PDF)</a>
 </aside>
 </div>
 
-<details id="proyectos-finales">
-<summary>Proyectos finales 2026</summary>
+<section id="clases">
+<h2>Clases</h2>
+<div class="temario">
+<nav class="indice" aria-label="Módulos">
+<a href="#modulo-1">Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</a>
+<a href="#modulo-2">Módulo 2 · Fundamentos de física y computación cuántica</a>
+<a href="#modulo-3">Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</a>
+<a href="#modulo-4">Módulo 4 · Vigilancia tecnológica e IA agéntica</a>
+<a href="#modulo-5">Módulo 5 · Proyectos finales</a>
+</nav>
+<div>
 
-<br>
+    <h3 id="modulo-1">Módulo 1 · Introducción a las tecnologías cuánticas y sus aplicaciones</h3>
+    <p class="clase"><span class="titulo">Clase 1 || Un tour por las tecnologías cuánticas</span><br><span class="links">Qué son y para qué sirven. Computación, simulación, comunicaciones y sensado.</span></p>
+    <p class="clase"><span class="titulo">Clase 2 || Principales casos de uso</span><br><span class="links">Era NISQ, Shor y Grover a vuelo de pájaro, simulación de sistemas cuánticos y optimización.</span></p>
+    <p class="clase"><span class="titulo">Clase 3 || Principales casos de uso (II)</span></p>
+    <p class="clase"><span class="titulo">Clase 4 || Clase práctica y presentación de trabajos del Módulo 1</span><br><span class="links">Lectura y presentación de papers en grupo.</span></p>
+    <h3 id="modulo-2">Módulo 2 · Fundamentos de física y computación cuántica</h3>
+    <p class="clase"><span class="titulo">Clase 5 || Estados y medidas cuánticas</span><br><span class="links">Información cuántica, esfera de Bloch y medidas, con las redes neuronales cuánticas como hilo conductor.</span></p>
+    <p class="clase"><span class="titulo">Clase 6 || Observables y valor medio</span><br><span class="links">Matrices hermíticas, teorema espectral, valor medio, el hamiltoniano como función de costo.</span></p>
+    <p class="clase"><span class="titulo">Clases 7, 8 y 9 || Entrelazamiento, circuitos y algoritmos cuánticos</span><br><span class="links">Producto tensorial, evolución temporal, compuertas, estados de Bell, circuitos parametrizables e introducción a los algoritmos cuánticos.</span></p>
+    <p class="clase"><span class="titulo">Clase 10 || El algoritmo de Shor</span><br><span class="links">Factorización y RSA, búsqueda del orden, factorización de 15. Incluye ejecución de código cuántico en la nube.</span></p>
+    <p class="clase"><span class="titulo">Clase 11 || Presentación de trabajos del Módulo 2</span></p>
+    <h3 id="modulo-3">Módulo 3 · Redes neuronales cuánticas y algoritmos seleccionados</h3>
+    <p class="clase"><span class="titulo">Clase 12 || Introducción a las redes neuronales</span><br><span class="links">Diferenciación automática usando JAX.</span></p>
+    <p class="clase"><span class="titulo">Clase 13 || Una red neuronal cuántica desde cero</span><br><span class="links">QNN programada a mano y loop de entrenamiento.</span></p>
+    <p class="clase"><span class="titulo">Clase 14 || PennyLane</span><br><span class="links">Programación cuántica con librerías: templates, optimizadores y hardware real.</span></p>
+    <p class="clase"><span class="titulo">Clase 15 || Optimización con circuitos cuánticos variacionales</span><br><span class="links">Una introducción a algunas aplicaciones en finanzas y procesado de grafos.</span></p>
+    <p class="clase"><span class="titulo">Clase 16 || Modelos generativos cuánticos</span><br><span class="links">La computadora cuántica como sampler. De las GANs clásicas a las qGANs.</span></p>
+    <p class="clase"><span class="titulo">Clase 17 || Tópicos avanzados de Quantum Machine Learning</span><br><span class="links">The hype detector, y por qué los VQAs son un punto de partida y no de llegada.</span></p>
+    <h3 id="modulo-4">Módulo 4 · Vigilancia tecnológica e IA agéntica</h3>
+    <p class="clase"><span class="titulo">Clase 18 || Vigilancia tecnológica</span><br><span class="links">Ecosistemas e iniciativas cuánticas, la región y Argentina, hoja de ruta.</span></p>
+    <p class="clase"><span class="titulo">Clase 19 || IA agéntica para Quantum</span><br><span class="links">MCPs y skills.</span></p>
+    <h3 id="modulo-5">Módulo 5 · Proyectos finales</h3>
+    <p class="clase"><span class="titulo">Clases 20 a 23 || Trabajo personalizado y desarrollo de proyectos finales</span></p>
+    <p class="clase"><span class="titulo">Clase 24 || Presentación de proyectos finales</span></p>
+  </div>
+</div>
+</section>
+
+<section id="proyectos-finales">
+<h2>Proyectos finales 2026</h2>
 <div class="proyectos">
 <div class="lista">
 <p class="clase">
@@ -137,11 +190,13 @@ Leonardo Devia, Mariano Devia<br>
 </div>
 <aside class="book">
 <iframe src="proyectos-finales-2026.pdf" title="Book de proyectos finales 2026" loading="lazy"></iframe>
-<a href="proyectos-finales-2026.pdf" target="_blank" rel="noopener"><img src="book.png" alt="Portada del book de proyectos finales 2026" loading="lazy">Ver el book</a> ·
+<a href="proyectos-finales-2026.pdf" target="_blank" rel="noopener"><img src="book.png" width="520" height="736" alt="Portada del book de proyectos finales 2026" loading="lazy">Ver el book</a> ·
 <a href="proyectos-finales-2026.pdf" download>Descargar (PDF)</a>
 </aside>
 </div>
-</details>
+</section>
+
+</main>
 
 </body>
 </html>

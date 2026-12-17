@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quantum-ai-crash-course.github.io/sitemap.xml
